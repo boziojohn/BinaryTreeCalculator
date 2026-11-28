@@ -10,12 +10,4 @@ A C program to evaluate mathematical expressions using a binary tree. Users can 
 - Provides a menu-driven interface
 - Visualizes the binary tree horizontally
 
-## Files
-- `main.c` – Main program implementing binary tree operations, evaluation, and menu
-- Additional helper files (if any) for tree operations
-
-## Usage
-
-### Compile
-```bash
-gcc -o calculator main.c
+This project implements data-structure logic and manipulation in C, demonstrating memory handling, structured data organization, and problem-solving in accordance with the course assignment requirements.
