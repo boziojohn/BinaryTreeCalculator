@@ -1,0 +1,22 @@
+# Compiled binaries & object files
+*.o
+*.obj
+*.out
+*.exe
+*.dSYM/
+project1-domes
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temporary files
+*.log
+*.tmp
